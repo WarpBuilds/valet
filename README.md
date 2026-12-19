@@ -25,7 +25,7 @@ Ideas and discussions without code work too.
 Claude Code:
 
 ```
-/plugin marketplace add satyamporwal04/valet
+/plugin marketplace add WarpBuilds/valet
 /plugin install valet@valet
 ```
 

@@ -3,8 +3,8 @@
   "description": "Park an AI coding session under a ticket and pick it up months later in a new chat, with its code, decisions and next step.",
   "version": "0.1.0",
   "author": { "name": "satyamporwal04" },
-  "homepage": "https://github.com/satyamporwal04/valet",
-  "repository": "https://github.com/satyamporwal04/valet",
+  "homepage": "https://github.com/WarpBuilds/valet",
+  "repository": "https://github.com/WarpBuilds/valet",
   "license": "MIT",
   "keywords": ["handoff", "context", "resume", "sessions", "git"]
 }
