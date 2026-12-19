@@ -1,0 +1,14 @@
+{
+  "name": "valet",
+  "description": "Valet: park an AI coding session under a ticket and pick it up later.",
+  "owner": {
+    "name": "satyamporwal04"
+  },
+  "plugins": [
+    {
+      "name": "valet",
+      "source": "./",
+      "description": "Park an AI coding session under a ticket and pick it up months later in a new chat."
+    }
+  ]
+}
